@@ -23,7 +23,8 @@
 * 아이디어
     * 회원가입 페이지를 통해 회원가입 (넥스트 학번 필요: 학번은 어떻게 수집하나?)
     * admin page(회원접근가능)에 개인정보 입력 --> DB에 저장 --> 작업큐에 변환 요청 --> 큐 확인후 서버는 static page로 생성 --> 어드민 및 해당 회원에게 완료 메일 발송 
-    * DB: noSQL: Dynamo or mongodb (Dynamo는 AWS에서 제공, 공짜로 사용 가능)     
+    * DB: ~~noSQL: Dynamo or mongodb (Dynamo는 AWS에서 제공, 공짜로 사용 가능)~~   
+    * DB: noSQL: mongodb 쓰는 게 좋을 것 같아요. (dynamo는 API가 조금 어렵네요.)    
     * 서버: AWS 활용, S3(스태틱 웹 페이지 무료), ec2 서버(무료 제공 가능), Dynamo
     * 필요한 페이지: 회원가입(넥스트 전용)/ 개인 페이지 생성/메인 페이지         
 
