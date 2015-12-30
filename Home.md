@@ -3,7 +3,7 @@
 -------------
 ### 개발
 0. [[개발문화]]
-1. [todolist]()
+1. [todolist - google docs](https://docs.google.com/spreadsheets/d/1mih2Pb9eiBzG1RfJ0gjGKxCGXTnqqo9_XBqyrKovFlI/edit?usp=sharing)
 2. [[개발-환경]]
 3. [[개발-서버]]
 4. [[개발-클라]]
