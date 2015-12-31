@@ -1,5 +1,7 @@
 ### 기획
 
+* [구글 docs TODO LIST](https://docs.google.com/spreadsheets/d/1mih2Pb9eiBzG1RfJ0gjGKxCGXTnqqo9_XBqyrKovFlI/edit?usp=sharing)에 정리
+
 -------------
 ### 개발
 0. [[개발문화]]
