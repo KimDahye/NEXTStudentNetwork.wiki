@@ -5,7 +5,8 @@
 * 로그인한 유저가 해당 API를 요청하면, 프로필을 수정 페이지를 return 해준다.
 * 응답형식: inner script 태그 안에 로그인한 유저 데이터를 json형식으로 갖고 있는, 프로필 수정 페이지 html
 
-### POST /profile
+### PUT /profile
+* 유저의 이미지 url(photourl)과 비전선언문(moto)를 업데이트한다. 
 * body
   * photourl = "이미지_URL"
   * moto ="비전선언문"
