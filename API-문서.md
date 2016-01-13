@@ -23,3 +23,10 @@
 } 
 ```
 * 성공, 실패한 user의 email 혹은 id (user를 식별할 수 있는 무언가)를 내려줘야하지 않을까? 이 부분은 아직 잘 모르겠다. 
+
+### PUT /detail
+* 유저의 마크다운 소개문(markdown)과 유투브 링크(movieurl)를 업데이트한다. 
+* body
+  * markdown = "#마크다운 문법의 소개문"
+  * movierul ="youtube.com/blabla"
+* 응답형식: PUT /profile 과 동일
